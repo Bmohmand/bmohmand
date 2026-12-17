@@ -1,27 +1,28 @@
-# Hi, I'm Bahram 👋
+# Bahram Mohmand
 
-I study CS at Stanford (AI track, math minor). I've interned at Palantir and
-Lockheed Martin, and spent about two years doing medical imaging research on
-head CT scans.
+CS at Stanford (AI track, math minor). Previously a software engineering intern
+at Palantir and Lockheed Martin, and a research assistant in medical imaging ML
+at Stanford.
 
-Some things I've worked on:
+## Projects
 
-- [decision-tracker](https://github.com/Bmohmand/decision-tracker) catches pull
-  requests that undo something a teammate did on purpose, like a pinned version
-  or a weird timeout. Built with [Noah](https://github.com/NoahSabb). There's a
-  [live dashboard](https://decision-tracker-bmo-0f17.vercel.app) if you want to
-  poke at it.
-- [Pupper Live](https://github.com/VictorChenCA/StanfordPupper) is a robot dog
-  that Twitch chat gets to control. [Video](https://www.youtube.com/watch?v=WkV3JSaMH1Y).
-- [Nexus](https://github.com/Bmohmand/Nexus) was a hackathon project. You take
-  photos of your gear, tell it where you're going, and it builds a packing list.
-- [SMART-GPT2](https://github.com/Tofuwang45/SMART-GPT2) tested whether
-  adversarial regularization helps when fine-tuning GPT-2. Short answer: barely.
+- [decision-tracker](https://github.com/Bmohmand/decision-tracker): flags pull
+  requests that undo a deliberate code decision, using reasons recovered from
+  git history. [Live dashboard](https://decision-tracker-bmo-0f17.vercel.app)
+- [Pupper Live](https://github.com/VictorChenCA/StanfordPupper): quadruped
+  robot controlled live through Twitch chat.
+  [Demo video](https://www.youtube.com/watch?v=WkV3JSaMH1Y)
+- [Nexus](https://github.com/Bmohmand/Nexus): builds a packing list from photos
+  of your gear and a trip description.
+- [SMART-GPT2](https://github.com/Tofuwang45/SMART-GPT2): SMART regularization
+  for GPT-2 fine-tuning on paraphrase detection and sonnet generation.
 
-I've also had a few PRs merged into
-[Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3ABmohmand+is%3Amerged)
+## Open source
+
+Merged pull requests in
+[Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3ABmohmand+is%3Amerged)
 and [crewAI](https://github.com/crewAIInc/crewAI/pulls?q=is%3Apr+author%3ABmohmand+is%3Amerged).
 
-Right now I'm mostly into agents and robotics, and learning Japanese on the side.
+## Contact
 
 bmohmand@stanford.edu · [LinkedIn](https://linkedin.com/in/bahram-mohmand)
