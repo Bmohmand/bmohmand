@@ -1,39 +1,27 @@
-# Bahram Mohmand
+# Hi, I'm Bahram 👋
 
-CS at Stanford (AI track, Math minor). Previously software engineering at
-Palantir and Lockheed Martin, and medical imaging ML research at Stanford's
-Center for Advanced Functional Neuroimaging.
+I study CS at Stanford (AI track, math minor). I've interned at Palantir and
+Lockheed Martin, and spent about two years doing medical imaging research on
+head CT scans.
 
-## Things I've built
+Some things I've worked on:
 
-- **[decision-tracker](https://github.com/Bmohmand/decision-tracker)**: finds
-  the deliberate choices in a codebase (a pinned version, a suppressed warning,
-  a hardcoded timeout), recovers why from git history, and flags pull requests
-  that undo one or make it stale. Ships as a GitHub Action, CLI and MCP server.
-  [Live dashboard](https://decision-tracker-bmo-0f17.vercel.app) ·
-  [demo pull requests](https://github.com/Bmohmand/decision-tracker-demo/pulls)
-- **[Pupper Live](https://github.com/VictorChenCA/StanfordPupper)**: a
-  quadruped robot dog with RL locomotion, vision and voice control that Twitch
-  chat steers by vote. [Demo video](https://www.youtube.com/watch?v=WkV3JSaMH1Y)
-- **[Nexus](https://github.com/Bmohmand/Nexus)**: photograph your gear, describe
-  the trip, get an optimized packing list. Multimodal embeddings in pgvector
-  plus an OR-Tools CP-SAT knapsack solver.
-- **[SMART-GPT2](https://github.com/Tofuwang45/SMART-GPT2)**: SMART adversarial
-  regularization for GPT-2 fine-tuning on paraphrase detection and sonnet
-  generation (CS 224N).
+- [decision-tracker](https://github.com/Bmohmand/decision-tracker) catches pull
+  requests that undo something a teammate did on purpose, like a pinned version
+  or a weird timeout. Built with [Noah](https://github.com/NoahSabb). There's a
+  [live dashboard](https://decision-tracker-bmo-0f17.vercel.app) if you want to
+  poke at it.
+- [Pupper Live](https://github.com/VictorChenCA/StanfordPupper) is a robot dog
+  that Twitch chat gets to control. [Video](https://www.youtube.com/watch?v=WkV3JSaMH1Y).
+- [Nexus](https://github.com/Bmohmand/Nexus) was a hackathon project. You take
+  photos of your gear, tell it where you're going, and it builds a packing list.
+- [SMART-GPT2](https://github.com/Tofuwang45/SMART-GPT2) tested whether
+  adversarial regularization helps when fine-tuning GPT-2. Short answer: barely.
 
-## Open source
+I've also had a few PRs merged into
+[Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3ABmohmand+is%3Amerged)
+and [crewAI](https://github.com/crewAIInc/crewAI/pulls?q=is%3Apr+author%3ABmohmand+is%3Amerged).
 
-- [Arize Phoenix](https://github.com/Arize-ai/phoenix):
-  [`px setup doctor`](https://github.com/Arize-ai/phoenix/pull/18069), a CLI
-  command that diagnoses connection problems, and
-  [read-only styles](https://github.com/Arize-ai/phoenix/pull/18515) for form
-  components
-- [crewAI](https://github.com/crewAIInc/crewAI):
-  [shared message contract tests](https://github.com/crewAIInc/crewAI/pull/8433)
-  extended to Gemini
+Right now I'm mostly into agents and robotics, and learning Japanese on the side.
 
-Interested in applied ML, agentic systems and robotics.
-
-[bmohmand@stanford.edu](mailto:bmohmand@stanford.edu) ·
-[LinkedIn](https://linkedin.com/in/bahram-mohmand)
+bmohmand@stanford.edu · [LinkedIn](https://linkedin.com/in/bahram-mohmand)
